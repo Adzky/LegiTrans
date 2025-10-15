@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A professional desk with a laptop, a document, and a pen, signifying official work.",
+      "imageUrl": "https://picsum.photos/seed/legitrans-hero/600/400",
+      "imageHint": "desk document"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Portrait of a professional-looking person.",
+      "imageUrl": "https://picsum.photos/seed/avatar1/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Portrait of another professional-looking person.",
+      "imageUrl": "https://picsum.photos/seed/avatar2/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Portrait of a third professional-looking person.",
+      "imageUrl": "https://picsum.photos/seed/avatar3/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "document-scan",
+      "description": "A scanned image of an official document.",
+      "imageUrl": "https://picsum.photos/seed/doc-scan/400/550",
+      "imageHint": "document paper"
+    }
+  ]
+}
